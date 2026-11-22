@@ -1,0 +1,6 @@
+# Co-author links used on the publications page.
+# Example:
+# "lastname":
+#   - firstname: ["Firstname", "F."]
+#     url: https://their-homepage.example
+{}

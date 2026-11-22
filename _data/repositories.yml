@@ -1,0 +1,9 @@
+github_users:
+  - Yiqi-Guo
+
+repo_description_lines_max: 2
+
+# Add your best repositories here (owner/repo). They appear as cards on /repositories/.
+# Pick the ones that recruiters should see first.
+github_repos:
+  # - Yiqi-Guo/your-best-project

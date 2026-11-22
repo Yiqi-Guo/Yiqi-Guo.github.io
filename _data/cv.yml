@@ -1,0 +1,76 @@
+# This file drives both the /cv/ page and the PDF CV.
+# When you push a change to this file, GitHub Actions renders it to
+# assets/rendercv/rendercv_output/Yiqi_Guo_CV.pdf with RenderCV and redeploys the site.
+# Format reference: https://docs.rendercv.com/user_guide/yaml_input_structure/
+#
+# TODO before sharing the site: fill in dates, courses, experience and skills.
+# Commented-out blocks below show the expected shape of each section.
+
+cv:
+  name: Yiqi Guo
+  label: M.S. Computer Science Student
+  email: yguo36@ncsu.edu
+  location: Raleigh, NC
+  summary: Computer science graduate student working across VR/XR, computer graphics, and AI for simulation.
+
+  social_networks:
+    - network: GitHub
+      username: Yiqi-Guo
+    - network: LinkedIn
+      username: yiqi-guo-971361319
+
+  sections:
+    Education:
+      - institution: North Carolina State University
+        location: Raleigh, NC
+        url: https://www.ncsu.edu/
+        area: Computer Science
+        studyType: M.S.
+        # start_date: 2025-08
+        # end_date: 2027-05 # expected graduation
+        # courses: "Computer Graphics, Machine Learning, ..."
+
+      # - institution: Your undergraduate university
+      #   location: City, Country
+      #   area: Your major
+      #   studyType: B.S.
+      #   start_date: 2020-09
+      #   end_date: 2024-06
+
+    Research:
+      - name: Volumetric video learning environments (VR/XR)
+        summary: Designing immersive learning spaces that use captured 3D motion and presence to help people understand, practice, and remember difficult concepts.
+        # start_date: 2025-09
+        # end_date: present
+        # highlights:
+        #   - What you built (engine, hardware, pipeline)
+        #   - A measurable result (user study, frame rate, accuracy)
+
+      - name: Machine learning for battery degradation
+        summary: Machine learning models for analyzing real-world battery degradation over time.
+        # start_date: 2025-01
+        # end_date: 2025-06
+        # highlights:
+        #   - Data and model (dataset size, model type)
+        #   - Result (error metric, comparison with a baseline)
+
+    # Experience:
+    #   - company: Company or lab name
+    #     position: Software Engineering Intern
+    #     location: City, State
+    #     start_date: 2025-05
+    #     end_date: 2025-08
+    #     highlights:
+    #       - Start with a verb and end with a number, e.g. "Cut load time by 40%".
+
+    # Skills:
+    #   - name: Languages
+    #     keywords: "C++, C#, Python"
+    #   - name: Graphics & XR
+    #     keywords: "Unity, OpenGL, Unreal Engine"
+    #   - name: Machine Learning
+    #     keywords: "PyTorch, scikit-learn"
+
+    Interests:
+      - name: Research
+        keywords: "VR/XR, computer graphics, volumetric video, AI for simulation"
