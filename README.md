@@ -9,10 +9,10 @@
 | 内容 | 文件 |
 |---|---|
 | 首页简介、头像旁的信息 | `_pages/about.md` |
-| 头像 | `assets/img/prof_pic.jpg`（建议 ≥ 600×600） |
+| 头像 | `assets/img/MyPhoto_Avatar.jpg`（换图后同时改 `_pages/about.md` 的 `image` 和 `_config.yml` 的 `og_image`） |
 | 网站标题、名字、描述 | `_config.yml` 顶部 |
 | 邮箱、GitHub、LinkedIn、Scholar 图标 | `_data/socials.yml` |
-| CV 页面 + 自动生成的 PDF | `_data/cv.yml` |
+| 简历 | `assets/pdf/Yiqi_Guo_Resume.pdf`（见下方“简历 PDF”） |
 | 项目 | `_projects/`：复制 `0_template.md`，改名并删掉 `published: false` |
 | 爱好 / 生活照片 | `_pages/life.md`，图片放在 `assets/img/` |
 | 论文 | `_bibliography/papers.bib`（BibTeX），然后把 `_pages/publications.md` 改成 `nav: true` |
@@ -24,8 +24,14 @@
 
 ## 简历 PDF
 
-- **学术 CV**：编辑 `_data/cv.yml` 后推送，`Render a CV` 工作流会生成 `assets/rendercv/rendercv_output/Yiqi_Guo_CV.pdf`，并自动重新部署。
-- **求职简历（一页）**：如果想用自己做的 PDF，把它放到 `assets/pdf/Yiqi_Guo_Resume.pdf`，再把 `_data/socials.yml` 和 `_pages/cv.md` 里的 `cv_pdf` 改成 `/assets/pdf/Yiqi_Guo_Resume.pdf`。
+简历以 Overleaf 上的 LaTeX 为准，网站只放导出的 PDF。
+
+1. 在 Overleaf 导出**不含手机号**的版本。
+2. 覆盖 `assets/pdf/Yiqi_Guo_Resume.pdf`，然后推送。
+
+`/resume` 页面、首页的 PDF 图标都会自动指向这个文件。
+
+带手机号的完整版只用于投递，不要放进网站。`assets/pdf/Yiqi_Guo_Resume_General.pdf` 已经加进 `.gitignore`，放在这个名字下不会被提交。
 
 ## 本地预览（可选）
 

@@ -1,39 +1,35 @@
 ---
 layout: page
-title: ML for Battery Degradation
-description: Machine learning models for real-world battery degradation analysis.
+title: Battery Data Analytics & Anomaly Detection
+description: Python pipelines and anomaly detection on NASA lithium-ion battery data.
 importance: 2
 category: research
 # img: assets/img/projects/battery-cover.jpg # card thumbnail; a results plot works well
 ---
 
+**Research Assistant** · Wilson College of Textiles, NC State University · Feb. 2026 – present
+
 ## Overview
 
-Batteries lose capacity in ways that depend on how they are used, charged, and stored. This project applies machine learning to real-world data to model how battery health degrades over time.
+Lithium-ion batteries degrade over many charge and discharge cycles, and unusual behavior can signal a fault. This project detects anomalies in multi-cycle battery data by combining machine learning with domain features from battery degradation and impedance.
+
+## What I built
+
+- **Independently** built Python data-processing pipelines to clean and align multi-cycle **NASA lithium-ion battery data** across charge, discharge, and impedance records.
+- Applied battery degradation and impedance concepts to **engineer features**, and implemented **Local Outlier Factor**, **Isolation Forest**, and **time-series methods** for anomaly detection.
+- Investigated **false positives and missed anomalies** by comparing model outputs with degradation features and impedance measurements across multiple battery cells.
+
+## Tech stack
+
+Python · Pandas · NumPy · scikit-learn · time-series analysis
 
 {% comment %}
-TODO: fill in the sections below, then delete this comment line and the matching endcomment line
-so they appear on the page. Until then they stay hidden.
-
-## My role
-
-What you personally did, e.g. data cleaning, feature engineering, model training, evaluation.
-
-## Data and model
-
-Dataset (source, size), features, model types (e.g. gradient boosting, LSTM),
-tools (Python, PyTorch, scikit-learn).
-
-## Results
-
-Error metrics and comparison with a baseline,
-e.g. "RMSE of 1.2% capacity, 30% lower than a linear baseline".
+TODO: a plot of detected anomalies over battery cycles is a great image for this page.
+Put it in assets/img/projects/, then delete this comment line and the matching endcomment line.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/projects/battery-results.png" title="Predicted vs. measured capacity" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/projects/battery-anomalies.png" title="Detected anomalies across cycles" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
-
-[Code](https://github.com/Yiqi-Guo/...) · [Report](...)
 {% endcomment %}

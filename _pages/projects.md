@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research and engineering projects. Each card opens a detailed write-up.
 nav: true
 nav_order: 1
-display_categories: [research] # add engineering once you have a project with category: engineering
+display_categories: [research, projects]
 horizontal: false
 ---
 

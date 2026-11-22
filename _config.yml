@@ -9,7 +9,7 @@ last_name: Guo
 contact_note: >
   Email is the best way to reach me. I'm open to full-time software, frontend, full-stack, applied AI, and ML engineering roles from December 2026, as well as internships with the potential to convert to full-time.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yiqi Guo is a computer science graduate student at NC State University working across VR/XR, computer graphics, and AI for simulation.
+  Yiqi Guo builds software across frontend, full-stack, XR, and machine learning. M.S. in Computer Science from NC State University. Open to work from December 2026.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -71,7 +71,7 @@ al_folio:
     allow_remote_loader: false
   features:
     cv:
-      enabled: true
+      enabled: false # the CV page shows the resume PDF exported from Overleaf instead
     distill:
       enabled: true
   compat:
@@ -111,7 +111,7 @@ max_width: 930px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: https://yiqi-guo.github.io/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
+og_image: https://yiqi-guo.github.io/assets/img/MyPhoto_Avatar.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

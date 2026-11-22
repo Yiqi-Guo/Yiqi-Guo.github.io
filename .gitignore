@@ -19,3 +19,6 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# Full resume with phone number: keep it out of the public site
+assets/pdf/Yiqi_Guo_Resume_General.pdf

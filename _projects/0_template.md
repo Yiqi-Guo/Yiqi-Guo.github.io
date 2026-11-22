@@ -1,13 +1,13 @@
 ---
 # Project template. This file is never published (published: false).
-# To add a project: copy this file, rename it (e.g. 3_my_project.md), delete the
+# To add a project: copy this file, rename it (e.g. 8_my_project.md), delete the
 # "published: false" line, and fill it in.
 published: false
 layout: page
 title: Project Title
 description: One line that says what it is and why it matters.
 importance: 99 # lower numbers appear first
-category: engineering # research or engineering (see display_categories in _pages/projects.md)
+category: projects # research or projects (see display_categories in _pages/projects.md)
 img: assets/img/projects/my-project-cover.jpg # card thumbnail
 ---
 

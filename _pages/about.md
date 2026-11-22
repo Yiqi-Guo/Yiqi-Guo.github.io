@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. Computer Science · <a href='https://www.ncsu.edu/'>NC State University</a> · <strong>Open to work from December 2026</strong>
+subtitle: M.S. in Computer Science, <a href='https://www.ncsu.edu/'>NC State University</a> · <strong>Open to work from December 2026</strong>
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: MyPhoto_Avatar.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Raleigh, NC</p>
-    <p><a href="mailto:yguo36@ncsu.edu">yguo36@ncsu.edu</a></p>
+    <p><a href="mailto:yiqiguo27@gmail.com">yiqiguo27@gmail.com</a></p>
 
 selected_papers: false # set to true once _bibliography/papers.bib has entries marked selected={true}
 social: true # includes social icons at the bottom of the page
@@ -22,11 +22,14 @@ latest_posts:
   enabled: false # set to true once you write posts in _posts/
 ---
 
-I'm Yiqi Guo, a Master's student in Computer Science at NC State University. I work at the intersection of **VR/XR**, **computer graphics**, and **artificial intelligence for simulation**: how computation can make complex systems more intuitive, useful, and human.
+I'm Yiqi Guo. I build software across the stack: frontend interfaces, REST-backed web apps, XR experiences in Unity, and machine learning pipelines. I earned my **Master of Computer Science at NC State University** (May 2026) and my **B.Eng. in Computer Science and Technology** at the University of Shanghai for Science and Technology.
 
-My work has included **volumetric video learning environments**, which use captured 3D motion and presence to build richer interactive learning experiences, and **machine learning models for real-world battery degradation analysis**.
+I'm currently a research assistant on two projects at NC State:
 
-I care about the last mile between a sophisticated technical idea and the person trying to understand or use it.
+- **AI-assisted interactive volumetric video:** extending a Unity/C# system for Meta Quest with multimodal annotations and branching interactions, and integrating GPT-4o mini and Google Speech-to-Text.
+- **Battery data analytics:** building Python pipelines and anomaly detection models (Local Outlier Factor, Isolation Forest, time-series methods) on NASA lithium-ion battery data.
+
+**Tech I use:** JavaScript, HTML/CSS, Python, Java, C#, C++, SQL · Node.js, REST APIs · PyTorch, scikit-learn, BERT, Pandas · Unity, XR Interaction Toolkit · MySQL, SQL Server · Git, Linux
 
 ### Open to work · available from December 2026
 
@@ -46,4 +49,4 @@ Based in Raleigh, NC · Open to relocating within the US
 
 Authorized to work in the US on F-1 OPT (through July 2027); will need H-1B sponsorship in the future.
 
-**Quick links:** [projects]({{ '/projects/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }}) · [GitHub](https://github.com/Yiqi-Guo) · [LinkedIn](https://www.linkedin.com/in/yiqi-guo-971361319/)
+**Quick links:** [projects]({{ '/projects/' | relative_url }}) · [resume]({{ '/cv/' | relative_url }}) · [GitHub](https://github.com/Yiqi-Guo) · [LinkedIn](https://www.linkedin.com/in/yiqi-guo-971361319/)
