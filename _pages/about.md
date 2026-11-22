@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. Computer Science · <a href='https://www.ncsu.edu/'>NC State University</a> · VR/XR, computer graphics, AI for simulation
+subtitle: M.S. Computer Science · <a href='https://www.ncsu.edu/'>NC State University</a> · <strong>Open to work from December 2026</strong>
 
 profile:
   align: right
@@ -28,8 +28,22 @@ My work has included **volumetric video learning environments**, which use captu
 
 I care about the last mile between a sophisticated technical idea and the person trying to understand or use it.
 
-<!-- TODO (job search): add one sentence such as
-     "I'm looking for full-time software / graphics / XR engineering roles starting May 2027."
-     Recruiters look for this first. -->
+### Open to work · available from December 2026
+
+I'm seeking **full-time roles** as a:
+
+- Software Engineer (New Grad / Early Career)
+- Frontend Engineer
+- Full-Stack Engineer
+- Applied AI Engineer
+- Machine Learning Engineer
+
+I'm also open to **internships with the potential to convert to full-time**.
+
+I'm especially interested in products that genuinely help people, in **education, health & wellbeing, mental health, and habit & behavior change**, and in interactive experiences across **XR, AR/VR, and HCI**.
+
+Based in Raleigh, NC · Open to relocating within the US
+
+Authorized to work in the US on F-1 OPT (through July 2027); will need H-1B sponsorship in the future.
 
 **Quick links:** [projects]({{ '/projects/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }}) · [GitHub](https://github.com/Yiqi-Guo) · [LinkedIn](https://www.linkedin.com/in/yiqi-guo-971361319/)
