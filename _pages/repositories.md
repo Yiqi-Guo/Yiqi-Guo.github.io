@@ -1,4 +1,7 @@
 ---
+# Hidden for now: the page is not built at all. To bring it back, delete the
+# "published: false" line below.
+published: false
 layout: page
 permalink: /repositories/
 title: repositories

@@ -16,7 +16,7 @@
 | 项目 | `_projects/`：复制 `0_template.md`，改名并删掉 `published: false` |
 | 爱好 / 生活照片 | `_pages/life.md`，图片放在 `assets/img/` |
 | 论文 | `_bibliography/papers.bib`（BibTeX），然后把 `_pages/publications.md` 改成 `nav: true` |
-| GitHub 仓库卡片 | `_data/repositories.yml` |
+| GitHub 仓库卡片（目前隐藏） | `_data/repositories.yml`；要显示时删掉 `_pages/repositories.md` 里的 `published: false` |
 | 博客文章 | 新建 `_posts/YYYY-MM-DD-title.md`，然后把 `_pages/blog.md` 改成 `nav: true` |
 | 新闻 / 动态 | 新建 `_news/*.md`，然后在 `_pages/about.md` 里把 `announcements.enabled` 改成 `true` |
 
