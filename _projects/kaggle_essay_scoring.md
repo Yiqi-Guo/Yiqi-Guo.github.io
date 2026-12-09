@@ -2,7 +2,7 @@
 layout: page
 title: Kaggle Feedback Prize – Automated Essay Scoring
 description: Silver medal. Ranked 73rd of 2,654 participants worldwide (top 3%).
-importance: 3
+importance: 4
 category: projects
 ---
 

@@ -3,7 +3,7 @@ layout: page
 title: work with me
 permalink: /work/
 description: Open to work from December 2026.
-nav: true
+nav: false # hidden from the navbar for now; the page is still reachable at /work/
 nav_order: 4
 ---
 
@@ -25,4 +25,4 @@ I'm especially interested in products that genuinely help people, in **education
 
 **Work authorization:** Authorized to work in the US on F-1 OPT (through July 2027); will need H-1B sponsorship in the future.
 
-[Download resume (PDF)]({{ '/assets/pdf/Yiqi_Guo_Industry_Resume.pdf' | relative_url }}) · [See projects →]({{ '/projects/' | relative_url }}) · [Email me](mailto:yiqiguo27@gmail.com)
+[Download resume (PDF)]({{ '/assets/pdf/Yiqi_Guo_Industry_Resume.pdf' | relative_url }}) · [See research and projects →]({{ '/research/' | relative_url }}) · [Email me](mailto:yiqiguo27@gmail.com)

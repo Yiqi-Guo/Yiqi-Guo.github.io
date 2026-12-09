@@ -2,8 +2,8 @@
 layout: page
 title: VR Immersive Ideation System
 description: An AI-powered VR mind-mapping prototype, from research question to pilot study.
-importance: 5
-category: research
+importance: 2
+category: projects
 ---
 
 **Sep. – Nov. 2025** · Independent project

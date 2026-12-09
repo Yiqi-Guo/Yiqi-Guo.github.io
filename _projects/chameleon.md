@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Chameleon: Risk Interpretation through Scene-Matched Textures in VR"
+title: "Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality"
 description: A VR user study on how scene-matched textures shape the way people interpret risk. arXiv preprint, 2026.
 importance: 3
 category: research

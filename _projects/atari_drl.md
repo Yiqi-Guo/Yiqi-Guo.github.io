@@ -2,7 +2,7 @@
 layout: page
 title: Deep Reinforcement Learning for Atari Alien
 description: A Double DQN agent that outperformed the Stable-Baselines3 baseline.
-importance: 4
+importance: 5
 category: projects
 ---
 

@@ -2,12 +2,9 @@
 layout: page
 title: research
 permalink: /research/
-description: Human-computer interaction, extended reality, and physical interfaces for learning and well-being.
 nav: true
 nav_order: 1
 ---
-
-## Research interests
 
 My research interests lie in **human-computer interaction (HCI)**, particularly in using **extended reality (XR)** and **physical/robotic interfaces** to support **learning, self-regulation, and well-being**.
 
@@ -39,23 +36,23 @@ Built the robot's 3-DOF neck (servos, Arduino); designing interaction flow and g
 Research Assistant · Advisor: [Dr. Mengmeng Zhu](https://textiles.ncsu.edu/people/mzhu7/), NC State University · Co-supervisor: [Dr. Jeongsub Choi](https://jeongsubc.github.io/), West Virginia University<br>
 Defined the research questions and paper structure; anomaly detection on NASA lithium-ion battery data. _Manuscript in preparation._
 
-**[Chameleon]({{ '/projects/chameleon/' | relative_url }})** · Aug. 2026<br>
+**[Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality]({{ '/projects/chameleon/' | relative_url }})** · Aug. 2026<br>
 Research Collaborator · Advisor: [Dr. Qiao Jin](https://georgiejin.com/), NC State University<br>
 Refined study design and ran VR user study sessions.
 
-## Other research projects
+## Projects
 
-- **[VR Immersive Ideation System]({{ '/projects/vr_ideation/' | relative_url }})** (Sep. – Nov. 2025): independently proposed; AI-powered VR mind-mapping with a 3-person pilot study.
+- **[NoteAssist]({{ '/projects/noteassist/' | relative_url }})** (Feb. – Apr. 2026): frontend of a Markdown note editor backed by REST APIs.
+- **[VR Immersive Ideation System]({{ '/projects/vr_ideation/' | relative_url }})** (Sep. – Nov. 2025): independently proposed AI-powered VR mind-mapping prototype, with a 3-person pilot study.
+- **[Multi-Class Sentiment Analysis & Clustering]({{ '/projects/sentiment_analysis/' | relative_url }})** (Feb. – Apr. 2025): BERT classification and clustering of 50,000 YouTube comments; 88.7% accuracy vs. 83% for SVM.
+- **[Kaggle Feedback Prize – Automated Essay Scoring]({{ '/projects/kaggle_essay_scoring/' | relative_url }})** (Dec. 2022): silver medal, 73rd of 2,654 (top 3%).
+- **[Deep Reinforcement Learning for Atari Alien]({{ '/projects/atari_drl/' | relative_url }})** (Sep. – Nov. 2024): Double DQN agent that outperformed the Stable-Baselines3 baseline.
+- **[Laboratory Intelligent Management System]({{ '/projects/lab_management_system/' | relative_url }})** (Dec. 2021 – Mar. 2022): WeChat Mini Program; third prize, Shanghai Collegiate Computer Application Competition.
+- **[Online Learning Platform]({{ '/projects/online_learning_platform/' | relative_url }})** (Nov. – Dec. 2021): tutoring forum with Java Servlets, JSP, and MySQL.
 
 ## Relevant coursework
 
 Human-Computer Interaction · Extended Reality and 3D Interaction · Programmer Centered Design and Research · Automated Learning and Data Analysis · Design and Analysis of Algorithms
-
-## Honors
-
-- Silver Medal, Kaggle Feedback Prize – English Language Learning (73/2,654, top 3%), 2022
-- Outstanding Graduate, University of Shanghai for Science and Technology, 2023
-- Third Prize, Shanghai College Student Computer Application Ability Competition, 2022
 
 ## Academic CV
 

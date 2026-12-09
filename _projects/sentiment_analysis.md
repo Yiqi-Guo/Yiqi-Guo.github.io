@@ -2,7 +2,7 @@
 layout: page
 title: Multi-Class Sentiment Analysis & Clustering
 description: BERT sentiment classification plus clustering of 50,000 YouTube comments. BERT reached 88.7% accuracy vs. 83% for SVM.
-importance: 2
+importance: 3
 category: projects
 ---
 

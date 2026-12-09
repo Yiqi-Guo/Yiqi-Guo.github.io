@@ -24,22 +24,26 @@ latest_posts:
   enabled: false # set to true once you write posts in _posts/
 ---
 
+## About me
+
 I'm Yiqi Guo. I build **interactive systems, in XR, with AI, and with physical and robotic interfaces, that help people learn, self-regulate, and stay well.**
 
-I earned my **Master of Computer Science at NC State University** (May 2026, GPA 3.97/4.00) and my **B.Eng. in Computer Science and Technology** at the University of Shanghai for Science and Technology.
+My research interests lie in **human-computer interaction (HCI)**, particularly in using **extended reality (XR)** and **physical/robotic interfaces** to support **learning, self-regulation, and well-being**. I'm preparing to apply to PhD programs, and I'm also open to industry roles ([work with me]({{ '/work/' | relative_url }})).
 
-I'm currently a research assistant at NC State:
+## Education
 
-- **With [Dr. Qiao Jin](https://georgiejin.com/):** [VoVive]({{ '/projects/vovive/' | relative_url }}), a VR system for interactive volumetric video, and a [robotic dog with projection-based AR]({{ '/projects/robotic_dog_ar/' | relative_url }}) for children's learning in museums.
-- **With [Dr. Mengmeng Zhu](https://textiles.ncsu.edu/people/mzhu7/):** [anomaly detection on lithium-ion battery data]({{ '/projects/battery_anomaly_detection/' | relative_url }}).
+**North Carolina State University**, Raleigh, NC · Aug. 2024 – May 2026<br>
+Master of Computer Science · GPA 3.97/4.00
 
-<div class="row mt-3">
-  <div class="col-sm-6 mt-3">
-    <h4><a href="{{ '/research/' | relative_url }}">Research →</a></h4>
-    <p>My interests in HCI and XR, research experience, and academic CV. I'm preparing to apply to PhD programs.</p>
-  </div>
-  <div class="col-sm-6 mt-3">
-    <h4><a href="{{ '/work/' | relative_url }}">Work with me →</a></h4>
-    <p>Software, frontend, full-stack, applied AI, and ML engineering roles. Available from December 2026.</p>
-  </div>
-</div>
+**University of Shanghai for Science and Technology**, Shanghai, China · Sep. 2019 – Jun. 2023<br>
+B.Eng. in Computer Science and Technology
+
+## Research experience
+
+- **[VoVive: Volumetric Video Interaction in VR Space]({{ '/projects/vovive/' | relative_url }})** · Research Assistant, Sep. 2025 – present
+- **[HanziScape: Connecting Chinese Character Evolution and Writing Practice in VR]({{ '/projects/hanziscape/' | relative_url }})** · First Author, Nov. 2026 · _Poster submitted to IEEE VR 2027, under review_
+- **[Robotic Dog and Projection-Based AR for Children's Learning]({{ '/projects/robotic_dog_ar/' | relative_url }})** · Research Assistant, Sep. 2026 – present
+- **[Battery Data Analytics and Anomaly Detection]({{ '/projects/battery_anomaly_detection/' | relative_url }})** · Research Assistant, Feb. 2026 – present · _Manuscript in preparation_
+- **[Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality]({{ '/projects/chameleon/' | relative_url }})** · Research Collaborator, Aug. 2026 · _arXiv preprint_
+
+[All research, publications, and projects →]({{ '/research/' | relative_url }})

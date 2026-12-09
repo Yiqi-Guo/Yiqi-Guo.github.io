@@ -15,7 +15,7 @@
 | 网站标题、名字、描述 | `_config.yml` 顶部 |
 | 邮箱、GitHub、LinkedIn、Scholar 图标 | `_data/socials.yml` |
 | 简历 / 学术 CV | `assets/pdf/Yiqi_Guo_Industry_Resume.pdf` 和 `assets/pdf/Yiqi_Guo_Academic_CV.pdf`（见下方“简历 PDF”） |
-| 项目 | `_projects/`：复制 `0_template.md`，改名并删掉 `published: false` |
+| 项目 | `_projects/`：复制 `0_template.md`，改名并删掉 `published: false`；再到 `_pages/research.md` 的列表里加一行链接（projects 列表页目前隐藏） |
 | 爱好 / 生活照片 | `_pages/life.md`，图片放在 `assets/img/` |
 | 论文 | `_bibliography/papers.bib`（BibTeX），然后把 `_pages/publications.md` 改成 `nav: true` |
 | GitHub 仓库卡片（目前隐藏） | `_data/repositories.yml`；要显示时删掉 `_pages/repositories.md` 里的 `published: false` |

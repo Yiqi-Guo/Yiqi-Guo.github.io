@@ -1,4 +1,7 @@
 ---
+# Hidden for now: research and projects are listed on /research/. Project detail pages
+# (/projects/<name>/) are still built. To bring this index page back, delete the line below.
+published: false
 layout: page
 title: projects
 permalink: /projects/
