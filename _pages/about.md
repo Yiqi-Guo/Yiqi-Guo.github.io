@@ -32,10 +32,12 @@ My research interests lie in **human-computer interaction (HCI)**, particularly 
 
 ## Education
 
-**North Carolina State University**, Raleigh, NC · Aug. 2024 – May 2026<br>
+**North Carolina State University**<br>
+Raleigh, NC · Aug. 2024 – May 2026<br>
 Master of Computer Science · GPA 3.97/4.00
 
-**University of Shanghai for Science and Technology**, Shanghai, China · Sep. 2019 – Jun. 2023<br>
+**University of Shanghai for Science and Technology**<br>
+Shanghai, China · Sep. 2019 – Jun. 2023<br>
 B.Eng. in Computer Science and Technology
 
 ## Research experience
