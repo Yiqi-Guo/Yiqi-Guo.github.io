@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: M.S. in Computer Science, <a href='https://www.ncsu.edu/'>NC State University</a> · HCI, XR, and applied AI
 
