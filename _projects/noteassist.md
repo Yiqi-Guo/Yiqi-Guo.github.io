@@ -2,7 +2,7 @@
 layout: page
 title: NoteAssist
 description: Frontend of a lightweight Markdown note editor backed by REST APIs.
-importance: 3
+importance: 1
 category: projects
 ---
 

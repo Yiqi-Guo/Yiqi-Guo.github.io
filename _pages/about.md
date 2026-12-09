@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. in Computer Science, <a href='https://www.ncsu.edu/'>NC State University</a> · <strong>Open to work from December 2026</strong>
+subtitle: M.S. in Computer Science, <a href='https://www.ncsu.edu/'>NC State University</a> · HCI, XR, and applied AI
 
 profile:
   align: right
@@ -16,37 +16,30 @@ selected_papers: false # set to true once _bibliography/papers.bib has entries m
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # set to true and add files to _news/ to show a news list
+  enabled: true # items live in _news/ (see README); scrolls when there are more than 3
+  scrollable: true
+  limit: # blank shows every item in _news/
 
 latest_posts:
   enabled: false # set to true once you write posts in _posts/
 ---
 
-I'm Yiqi Guo. I build software across the stack: frontend interfaces, REST-backed web apps, XR experiences in Unity, and machine learning pipelines. I earned my **Master of Computer Science at NC State University** (May 2026) and my **B.Eng. in Computer Science and Technology** at the University of Shanghai for Science and Technology.
+I'm Yiqi Guo. I build **interactive systems, in XR, with AI, and with physical and robotic interfaces, that help people learn, self-regulate, and stay well.**
 
-I'm currently a research assistant on two projects at NC State:
+I earned my **Master of Computer Science at NC State University** (May 2026, GPA 3.97/4.00) and my **B.Eng. in Computer Science and Technology** at the University of Shanghai for Science and Technology.
 
-- **AI-assisted interactive volumetric video:** extending a Unity/C# system for Meta Quest with multimodal annotations and branching interactions, and integrating GPT-4o mini and Google Speech-to-Text.
-- **Battery data analytics:** building Python pipelines and anomaly detection models (Local Outlier Factor, Isolation Forest, time-series methods) on NASA lithium-ion battery data.
+I'm currently a research assistant at NC State:
 
-**Tech I use:** JavaScript, HTML/CSS, Python, Java, C#, C++, SQL · Node.js, REST APIs · PyTorch, scikit-learn, BERT, Pandas · Unity, XR Interaction Toolkit · MySQL, SQL Server · Git, Linux
+- **With [Dr. Qiao Jin](https://georgiejin.com/):** [VoVive]({{ '/projects/vovive/' | relative_url }}), a VR system for interactive volumetric video, and a [robotic dog with projection-based AR]({{ '/projects/robotic_dog_ar/' | relative_url }}) for children's learning in museums.
+- **With [Dr. Mengmeng Zhu](https://textiles.ncsu.edu/people/mzhu7/):** [anomaly detection on lithium-ion battery data]({{ '/projects/battery_anomaly_detection/' | relative_url }}).
 
-### Open to work · available from December 2026
-
-I'm seeking **full-time roles** as a:
-
-- Software Engineer (New Grad / Early Career)
-- Frontend Engineer
-- Full-Stack Engineer
-- Applied AI Engineer
-- Machine Learning Engineer
-
-I'm also open to **internships with the potential to convert to full-time**.
-
-I'm especially interested in products that genuinely help people, in **education, health & wellbeing, mental health, and habit & behavior change**, and in interactive experiences across **XR, AR/VR, and HCI**.
-
-Based in Raleigh, NC · Open to relocating within the US
-
-Authorized to work in the US on F-1 OPT (through July 2027); will need H-1B sponsorship in the future.
-
-**Quick links:** [projects]({{ '/projects/' | relative_url }}) · [resume]({{ '/cv/' | relative_url }}) · [GitHub](https://github.com/Yiqi-Guo) · [LinkedIn](https://www.linkedin.com/in/yiqi-guo-971361319/)
+<div class="row mt-3">
+  <div class="col-sm-6 mt-3">
+    <h4><a href="{{ '/research/' | relative_url }}">Research →</a></h4>
+    <p>My interests in HCI and XR, research experience, and academic CV. I'm preparing to apply to PhD programs.</p>
+  </div>
+  <div class="col-sm-6 mt-3">
+    <h4><a href="{{ '/work/' | relative_url }}">Work with me →</a></h4>
+    <p>Software, frontend, full-stack, applied AI, and ML engineering roles. Available from December 2026.</p>
+  </div>
+</div>

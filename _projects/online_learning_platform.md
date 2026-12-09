@@ -2,7 +2,7 @@
 layout: page
 title: Online Learning Platform
 description: Tutoring forum built with Java Servlets, JSP, and MySQL in an MVC architecture.
-importance: 7
+importance: 6
 category: projects
 ---
 

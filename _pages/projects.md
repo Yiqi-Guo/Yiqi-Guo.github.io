@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 description: Research and engineering projects. Each card opens a detailed write-up.
 nav: true
-nav_order: 1
+nav_order: 2
 display_categories: [research, projects]
 horizontal: false
 ---

@@ -7,13 +7,13 @@ first_name: Yiqi
 middle_name:
 last_name: Guo
 contact_note: >
-  Email is the best way to reach me. I'm open to full-time software, frontend, full-stack, applied AI, and ML engineering roles from December 2026, as well as internships with the potential to convert to full-time.
+  Email is the best way to reach me, whether about research or about a role.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yiqi Guo builds software across frontend, full-stack, XR, and machine learning. M.S. in Computer Science from NC State University. Open to work from December 2026.
+  Yiqi Guo builds interactive systems in XR and with AI that help people learn, stay well, and change habits. HCI and XR research; software and applied AI engineering. M.S. in Computer Science, NC State University.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Yiqi Guo, software engineer, frontend engineer, full-stack engineer, applied AI engineer, machine learning engineer, VR, XR, HCI, NC State
+keywords: Yiqi Guo, HCI, XR, AR, VR, human-computer interaction, volumetric video, software engineer, applied AI engineer, machine learning engineer, NC State
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 💡 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.

@@ -4,7 +4,7 @@ title: life
 permalink: /life/
 description: Beyond the lab.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 The things I notice outside research often shape the way I approach it: images, places, stories, and small details.

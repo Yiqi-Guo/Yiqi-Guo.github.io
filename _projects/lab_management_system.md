@@ -2,7 +2,7 @@
 layout: page
 title: Laboratory Intelligent Management System
 description: WeChat Mini Program for lab equipment repair; third prize, Shanghai Collegiate Computer Application Competition.
-importance: 6
+importance: 5
 category: projects
 ---
 
