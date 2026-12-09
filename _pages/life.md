@@ -7,7 +7,6 @@ nav: true
 nav_order: 5
 ---
 
-The things I notice outside research often shape the way I approach it: images, places, stories, and small details.
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
