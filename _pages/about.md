@@ -48,6 +48,6 @@ B.Eng. in Computer Science and Technology
 - **[Battery Data Analytics and Anomaly Detection]({{ '/projects/battery_anomaly_detection/' | relative_url }})** · Research Assistant, Feb. 2026 – present · _Manuscript in preparation_
 - **[Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality]({{ '/projects/chameleon/' | relative_url }})** · Research Collaborator, Aug. 2026 · _arXiv preprint_ -->
 
-[CV 2026 →]({{ '/cv/' | relative_url }})
+[CV 2026 →]({{ '/cv/' | relative_url }})<br>
 [All research, publications, and projects →]({{ '/research/' | relative_url }})
 

@@ -108,6 +108,6 @@ comment line and the matching endcomment line.
 
 Human-Computer Interaction · Extended Reality and 3D Interaction · Programmer Centered Design and Research · Automated Learning and Data Analysis · Design and Analysis of Algorithms -->
 
-## Academic CV
+<!-- ## Academic CV
 
-[Download academic CV (PDF)]({{ '/assets/pdf/Yiqi_Guo_Academic_CV.pdf' | relative_url }})
+[Download academic CV (PDF)]({{ '/assets/pdf/Yiqi_Guo_Academic_CV.pdf' | relative_url }}) -->
