@@ -62,7 +62,7 @@ comment line and the matching endcomment line.
       <a class="rx-title" href="{{ '/projects/hanziscape/' | relative_url }}">HanziScape: Connecting Chinese Character Evolution and Writing Practice in VR</a>
       <span class="rx-date">Nov. 2026</span>
     </div>
-    <div class="rx-role">First Author · Advisor: <a href="https://georgiejin.com/">Dr. Qiao Jin</a>, NC State University</div>
+    <div class="rx-role">Lead Researcher · Advisor: <a href="https://georgiejin.com/">Dr. Qiao Jin</a>, NC State University</div>
     <p class="rx-desc">Immersive VR system connecting character evolution with handwriting practice, with geometry-based stroke assessment and real-time feedback.</p>
     <span class="rx-status">Poster submitted to IEEE VR 2027, under review</span>
   </div>
