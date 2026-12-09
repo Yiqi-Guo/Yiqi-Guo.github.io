@@ -40,12 +40,14 @@ Master of Computer Science · GPA 3.97/4.00
 Shanghai, China · Sep. 2019 – Jun. 2023<br>
 B.Eng. in Computer Science and Technology
 
-## Research experience
+<!-- ## Research experience
 
 - **[VoVive: Volumetric Video Interaction in VR Space]({{ '/projects/vovive/' | relative_url }})** · Research Assistant, Sep. 2025 – present
 - **[HanziScape: Connecting Chinese Character Evolution and Writing Practice in VR]({{ '/projects/hanziscape/' | relative_url }})** · First Author, Nov. 2026 · _Poster submitted to IEEE VR 2027, under review_
 - **[Robotic Dog and Projection-Based AR for Children's Learning]({{ '/projects/robotic_dog_ar/' | relative_url }})** · Research Assistant, Sep. 2026 – present
 - **[Battery Data Analytics and Anomaly Detection]({{ '/projects/battery_anomaly_detection/' | relative_url }})** · Research Assistant, Feb. 2026 – present · _Manuscript in preparation_
-- **[Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality]({{ '/projects/chameleon/' | relative_url }})** · Research Collaborator, Aug. 2026 · _arXiv preprint_
+- **[Chameleon: Exploring Risk Interpretation through Scene-Matched Textures in Virtual Reality]({{ '/projects/chameleon/' | relative_url }})** · Research Collaborator, Aug. 2026 · _arXiv preprint_ -->
 
+[CV 2026 →]({{ '/cv/' | relative_url }})
 [All research, publications, and projects →]({{ '/research/' | relative_url }})
+

@@ -81,7 +81,7 @@ comment line and the matching endcomment line.
     </div>
     <div class="rx-role">Research Assistant · Advisor: <a href="https://textiles.ncsu.edu/people/mzhu7/">Dr. Mengmeng Zhu</a>, NC State University · Co-supervisor: <a href="https://jeongsubc.github.io/">Dr. Jeongsub Choi</a>, West Virginia University</div>
     <p class="rx-desc">Defined the research questions and paper structure; anomaly detection on NASA lithium-ion battery data.</p>
-    <span class="rx-status">Manuscript in preparation</span>
+    <!-- <span class="rx-status">Manuscript in preparation</span> -->
   </div>
   <div class="rx-card">
     <div class="rx-head">
