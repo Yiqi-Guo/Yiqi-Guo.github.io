@@ -8,6 +8,8 @@ category: projects
 
 **Dec. 2021 – Mar. 2022**
 
+[Source on GitHub](https://github.com/Yiqi-Guo/iLab-Intelligent-Lab-Management-System)
+
 ## Overview
 
 A WeChat Mini Program that helps university labs manage equipment repairs. Repair requests are linked to specific equipment through QR codes.

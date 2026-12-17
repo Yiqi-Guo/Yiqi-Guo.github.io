@@ -8,6 +8,8 @@ category: projects
 
 **Team project · Feb. – Apr. 2025**
 
+[Source on GitHub](https://github.com/Yiqi-Guo/Multi-Class-Sentiment-Analysis-and-Clustering)
+
 ## Overview
 
 A hybrid, two-stage NLP pipeline that combines **BERT-based three-class sentiment classification** with **clustering** of social media text, using Twitter data and **50,000 YouTube comments from 500 videos**.

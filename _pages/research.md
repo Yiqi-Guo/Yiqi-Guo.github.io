@@ -72,7 +72,7 @@ comment line and the matching endcomment line.
       <span class="rx-date">Sep. 2026 – present</span>
     </div>
     <div class="rx-role">Research Assistant · Advisor: <a href="https://georgiejin.com/">Dr. Qiao Jin</a>, NC State University</div>
-    <p class="rx-desc">Built the robot's 3-DOF neck (servos, Arduino); designing interaction flow and game content for children in museums.</p>
+    <p class="rx-desc">Built the robot's 3-DOF neck (servos, Arduino); designing interaction flow and game content for children in museums. <a href="https://github.com/Yiqi-Guo/RobotNeck">Robot neck controller on GitHub →</a></p>
   </div>
   <div class="rx-card">
     <div class="rx-head">
@@ -98,10 +98,10 @@ comment line and the matching endcomment line.
 
 - **[NoteAssist]({{ '/projects/noteassist/' | relative_url }})** (Feb. – Apr. 2026): frontend of a Markdown note editor backed by REST APIs.
 - **[VR Immersive Ideation System]({{ '/projects/vr_ideation/' | relative_url }})** (Sep. – Nov. 2025): independently proposed AI-powered VR mind-mapping prototype, with a 3-person pilot study.
-- **[Multi-Class Sentiment Analysis & Clustering]({{ '/projects/sentiment_analysis/' | relative_url }})** (Feb. – Apr. 2025): BERT classification and clustering of 50,000 YouTube comments; 88.7% accuracy vs. 83% for SVM.
+- **[Multi-Class Sentiment Analysis & Clustering]({{ '/projects/sentiment_analysis/' | relative_url }})** (Feb. – Apr. 2025): BERT classification and clustering of 50,000 YouTube comments; 88.7% accuracy vs. 83% for SVM. [GitHub](https://github.com/Yiqi-Guo/Multi-Class-Sentiment-Analysis-and-Clustering)
 - **[Kaggle Feedback Prize – Automated Essay Scoring]({{ '/projects/kaggle_essay_scoring/' | relative_url }})** (Dec. 2022): silver medal, 73rd of 2,654 (top 3%).
 - **[Deep Reinforcement Learning for Atari Alien]({{ '/projects/atari_drl/' | relative_url }})** (Sep. – Nov. 2024): Double DQN agent that outperformed the Stable-Baselines3 baseline.
-- **[Laboratory Intelligent Management System]({{ '/projects/lab_management_system/' | relative_url }})** (Dec. 2021 – Mar. 2022): WeChat Mini Program; third prize, Shanghai Collegiate Computer Application Competition.
+- **[Laboratory Intelligent Management System]({{ '/projects/lab_management_system/' | relative_url }})** (Dec. 2021 – Mar. 2022): WeChat Mini Program; third prize, Shanghai Collegiate Computer Application Competition. [GitHub](https://github.com/Yiqi-Guo/iLab-Intelligent-Lab-Management-System)
 - **[Online Learning Platform]({{ '/projects/online_learning_platform/' | relative_url }})** (Nov. – Dec. 2021): tutoring forum with Java Servlets, JSP, and MySQL.
 
 <!-- ## Relevant coursework

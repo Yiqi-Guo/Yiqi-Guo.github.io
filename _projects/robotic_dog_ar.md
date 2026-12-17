@@ -12,6 +12,8 @@ category: research
 
 This project combines a **robotic dog** with **projection-based augmented reality** to create learning and interaction experiences for **children in public spaces such as museums**.
 
+[Robot neck controller source on GitHub](https://github.com/Yiqi-Guo/RobotNeck)
+
 ## What I'm doing
 
 - **Built and programmed the movable 3-DOF neck hardware**, including servo wiring and **Arduino** embedded control.

@@ -49,6 +49,7 @@ nav_order: 2
   }
   .work-page .work-category { margin-bottom: 0.5rem; color: var(--global-theme-color); font-size: 0.8rem; font-weight: 600; }
   .work-page .work-stack { margin-top: auto; margin-bottom: 0; padding-top: 0.25rem; font-size: 0.85rem; }
+  .work-page .work-source { margin: 0.75rem 0 0; font-size: 0.9rem; }
   .work-skills { margin: 0; }
   .work-skills dt { margin-top: 1rem; font-weight: 600; }
   .work-skills dd { margin: 0.25rem 0 0; }
@@ -93,6 +94,7 @@ nav_order: 2
         <p>A WeChat Mini Program for reporting and managing laboratory equipment repairs.</p>
         <p>I built the maintainer module with Node.js cloud functions, linked repair requests to equipment through QR codes, and implemented repair recommendations and status updates. The project won third prize in the Shanghai Collegiate Computer Application Competition.</p>
         <p class="work-stack">Node.js · WeChat Mini Program · WXML/WXSS · Vant Weapp</p>
+        <p class="work-source"><a href="https://github.com/Yiqi-Guo/iLab-Intelligent-Lab-Management-System" aria-label="Lab Equipment Management source on GitHub">Source on GitHub →</a></p>
       </article>
 
       <article class="work-card">
@@ -117,6 +119,7 @@ nav_order: 2
         <p>A team NLP pipeline combining sentiment classification with clustering across 50,000 YouTube comments from 500 videos.</p>
         <p>I developed K-means++ clustering with hierarchical clustering for outliers, defined dataset features, and designed text preprocessing. The team's BERT classifier achieved 88.7% accuracy against an 83% SVM baseline.</p>
         <p class="work-stack">Python · BERT · scikit-learn · Pandas · K-means++</p>
+        <p class="work-source"><a href="https://github.com/Yiqi-Guo/Multi-Class-Sentiment-Analysis-and-Clustering" aria-label="Sentiment Analysis and Clustering source on GitHub">Source on GitHub →</a></p>
       </article>
 
       <article class="work-card">
